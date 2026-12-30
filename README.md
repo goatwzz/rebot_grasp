@@ -151,7 +151,6 @@ rebot_grasp/
 │   ├── grasp.py / grasp_set.py # 传统 GraspNet 流程
 │   └── collect_handeye_eih.py  # 标定采集
 ├── utils/                      # VLM、SAM、抓取筛选、放置几何与录像
-├── tests/                      # 离线单元测试
 ├── docs/                       # 上游英文教程
 ├── environment.yml
 ├── README_zh.md                # 详细中文教程
